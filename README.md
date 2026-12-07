@@ -49,14 +49,13 @@ There are 23 tests in four files. On the untouched starter, 15 pass and 8 fail. 
 
 ## My screenshot
 
-![The home screen greeting me on my phone](screenshot.png)
+![The home screen greeting me on my phone]![alt text](screenshot.png)
 
 Replace this picture with your own. Take a screenshot of the home screen greeting you by your own name on your phone, name it `screenshot.png`, and put it in the top folder of this repository, next to this README.
 
 ## AI note
 
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
-
+I asked AI why _formKey.currentState can be null, and checked its answer on api.flutter.dev
 ## Next weeks
 
 Keep this repo. From week 5, each handout tells you how to add that week's starter files to it, the same way.
